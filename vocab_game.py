@@ -191,22 +191,22 @@ ans6 = st.text_input(
     value=st.session_state.ans6_val,
 )
 
-ans 7= st.text_input(
+ans7= st.text_input(
     "ข้อ 7: My l _ _ t o _ is very new.💻",
     value=st.session_state.ans7_val,
 )
 
-ans 8= st.text_input(
+ans8= st.text_input(
     "ข้อ 8: I eat w _ t e _ m e l _ _ in the summer.🍉",
     value=st.session_state.ans8_val,
 )
 
-ans 9= st.text_input(
+ans9= st.text_input(
     "ข้อ 9: My father drives a c _ _.🚗",
     value=st.session_state.ans9_val,
 )
 
-ans 10= st.text_input(
+ans10= st.text_input(
     "ข้อ 10: I got a g i _ _ on my birthday.🎁",
     value=st.session_state.ans10_val,
 )
