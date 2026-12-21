@@ -37,7 +37,7 @@ def reset_game():
     st.session_state.ans7_val = ""  # เคลียร์ค่าช่องข้อ 7
     st.session_state.ans8_val = ""  # เคลียร์ค่าช่องข้อ 8
     st.session_state.ans9_val = ""  # เคลียร์ค่าช่องข้อ 9
-    st.session_state.ans10_val = ""  # เคลียร์ค่าช่องข้อ 10
+    st.session_state.ans10_val = "" # เคลียร์ค่าช่องข้อ 10
     st.session_state.start = time.time()  # เริ่มเวลาใหม่
     st.session_state.is_ended = False  # ปิด Dialog
 
@@ -59,7 +59,7 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
     u_ans7 = ans7.strip().lower()
     u_ans8 = ans8.strip().lower()
     u_ans9 = ans9.strip().lower()
-    u_ans10 = an10.strip().lower()
+    u_ans10 = ans10.strip().lower()
 
     # ตรวจข้อ 1
     if u_ans1 == "apple":
